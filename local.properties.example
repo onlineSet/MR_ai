@@ -1,0 +1,6 @@
+# Recommended (most secure): point to your deployed WebSocket backend proxy
+# Example: LIVE_PROXY_URL=wss://your-app.run.app/api/live
+LIVE_PROXY_URL=
+
+# Optional for personal local debug testing only (never commit local.properties):
+GEMINI_API_KEY=
